@@ -5,7 +5,7 @@ simulator (`opcua-mes`), which is [Part 1, Factory Sim OPC UA MES](https://marke
 
 An on-premise MES over OPC UA: jobs on four work centers. Pull jobs and counts from an MES, calculate OEE, buffer through a network cut. Bootcamp courses 2, 7 and 9.
 
-The package adds 1 device, 12 device subscriptions, 3 data flows and 1 screen to your tenant, bound to the device gateway the
+The package adds 1 device, 4 data flows and 1 screen to your tenant, bound to the device gateway the
 [Factory Simulation Suite](https://marketplace.fuuz.com/apps/factory-simulation-suite) installs and pairs as `sims-gateway`.
 
 ## Install
@@ -17,7 +17,7 @@ The package adds 1 device, 12 device subscriptions, 3 data flows and 1 screen to
 3. Pair the gateway once: open http://localhost:5990, sign in with your Fuuz email, password and domain, pick your
    tenant, keep the suggested gateway user email and click **Create/Log in user**. It pairs as `sims-gateway`.
 4. Install this package into the same tenant from the Fuuz Marketplace, or import
-   [Plant Sim OPC UA MES@1.3.2.fuuz](Plant%20Sim%20OPC%20UA%20MES@1.3.2.fuuz) from this repo.
+   [Plant Sim OPC UA MES@1.3.3.fuuz](Plant%20Sim%20OPC%20UA%20MES@1.3.3.fuuz) from this repo.
 5. Give yourself the **Plant Simulators** role, then open **MES Dashboard**. The simulator's own page (from the launch panel) walks
    through the same steps under **Connect to Fuuz**.
 
@@ -26,9 +26,8 @@ The package adds 1 device, 12 device subscriptions, 3 data flows and 1 screen to
 - Devices: simsMesOpcua
 - Screens: Plant Sim MES Dashboard
 - Routes: MES Dashboard
-- Data flows: simsDeviceDashboard, simsNativeSeed, simsMesOpcuaLive
+- Data flows: simsDeviceDashboard, simsNativeSeed, simsMesOpcuaLive, simsMesSubscriptions
 - Roles: Plant Simulators
-- Device subscriptions: 12
 
-Version 1.3.2. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
+Version 1.3.3. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
 and training, not for production use.
